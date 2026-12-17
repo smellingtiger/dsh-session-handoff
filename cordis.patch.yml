@@ -1,0 +1,7 @@
+# dsh-session-handoff bundle: one Host row that registers the `/handoff`
+# command. The Web client half (./client.js) adds the "交接" button under
+# every user message and runs that command.
+- insert:
+    - id: session-handoff
+      name: dsh-session-handoff
+      config: {}

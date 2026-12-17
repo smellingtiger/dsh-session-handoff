@@ -1,0 +1,59 @@
+{
+  "name": "dsh-session-handoff",
+  "version": "1.0.0",
+  "description": "在最后一条用户消息下方提供「交接」按钮，一键让 AI 按固定提示词整理当前项目，生成供下一次全新会话继续开发用的交接文档。",
+  "type": "module",
+  "license": "MIT",
+  "author": "yyf",
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "handoff",
+    "session",
+    "continuity"
+  ],
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test test/smoke.test.mjs"
+  },
+  "engines": {
+    "dsh": "^0.3.0-rc.3"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-api-remotes",
+        "@deepseek-ai/dsh-client-ui-chat",
+        "@deepseek-ai/dsh-client-ui-context-menu"
+      ]
+    }
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/smellingtiger/dsh-session-handoff.git"
+  },
+  "homepage": "https://github.com/smellingtiger/dsh-session-handoff#readme",
+  "bugs": {
+    "url": "https://github.com/smellingtiger/dsh-session-handoff/issues"
+  }
+}

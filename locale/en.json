@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Session handoff",
+    "description": "Adds a labeled Handoff action under the last user message and a /handoff command in the composer. Either one asks the assistant to write a handoff document for this project (goal, progress, key decisions, changed files, verified results, failed attempts, open problems, and next steps) as its next reply in the current session, using a fixed prompt you can change in this plugin's config.prompt; a second request is refused while the document is still being written. Copy the document into a new session to continue. Turning the plugin off removes the button and the command; documents already written stay."
+  }
+}
